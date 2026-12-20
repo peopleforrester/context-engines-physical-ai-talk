@@ -3,18 +3,19 @@
 
 # context-engines-physical-ai-talk
 
-**Context Engines for Physical AI: What Changes When the Agent Has Legs** (working title)
+**Context Engines for Physical AI: What Changes When the Agent Has Legs**
 
 Proposed by Michael Forrester for AI Council 2027, Physical AI, San Francisco, March 23 to 24, 2027.
 
-**Status, December 19, 2026:** the research is done and published here. The robot has not been bought yet,
-and the engine and the demo are not built. The code and measurements will be added as they are finished.
+**Status, December 20, 2026:** the research is done and published here. The robot is on order, and the engine and
+the demo are not built. The code and measurements will be added as they are finished.
 
 ## The talk
 
 A robot can fail a simple errand because it has no record of where the kitchen is, where it last saw
-the cup, or that the hallway door is shut. A context engine supplies those facts. Before each action it works out which facts the robot needs, asks the store that holds them, and hands
-the planner a short briefing.
+the cup, or that the hallway door is shut. A context engine supplies those facts. Before each action it
+works out which facts the robot needs, asks the store that holds them, and hands the planner a
+short briefing.
 
 On stage, a volunteer moves a cup through a miniature mythical city with a maze in it, and the robot has
 to fetch it. It runs the same errand with the engine and without it. The talk reports where the engine

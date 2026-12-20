@@ -11,6 +11,8 @@ Approved: pending
 - [x] Link the three related repositories (#1)
 - [x] README for conference reviewers (#2)
 - [x] Import the research sweep (#4)
-- [ ] PRD 3, the Hexi demo: drafted in `prds/3-hexi-demo.md`, four questions open, approval pending (#3)
+- [ ] PRD 3, the Hexi demo: drafted in `prds/3-hexi-demo.md`, one question open (Q3, grasping), approval pending (#3)
 - [ ] Build PRD 3, milestones M1 to M9, dry run by 2027-03-09
-- [ ] Replace the working title in the README once Michael picks one
+- [x] Submitted title in the README
+- [ ] Order spare batteries and a second charger (PRD 3, M1)
+- [ ] Record AI Council's reply, due early January 2027 (#5)
